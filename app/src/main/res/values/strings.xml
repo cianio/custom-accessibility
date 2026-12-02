@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Custom Menu</string>
+    <string name="service_description">Open a panel of device controls using the accessibility shortcut. Does not read other apps, record input, or send data anywhere.</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#B8C9FF</item>
+        <item name="android:windowBackground">#14161C</item>
+        <item name="android:statusBarColor">#14161C</item>
+        <item name="android:navigationBarColor">#14161C</item>
+    </style>
+</resources>
